@@ -1,0 +1,107 @@
+@font-face {
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/arial.ttf");
+}
+@font-face {
+	font-family: "Lucida Bright";
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/LBRITE.TTF");
+}
+@font-face {
+	font-family: "Lucida Bright";
+	font-style: normal;
+	font-weight: 600;
+	src: url("../font/LBRITED.TTF");
+}
+.Base {
+font-family:Arial, sans-serif;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+hyphens:none;
+}
+
+.Heading_1 {
+font-weight:bold;
+font-size:1.666667em;
+text-align:center;
+}
+
+.Heading_3 {
+font-family:"Lucida Bright", serif;
+font-weight:bold;
+font-size:2.0em;
+margin-top:2em;
+}
+
+.PoemOne_Title {
+text-align:left;
+}
+
+.PoemOne_Author {
+font-family:"Lucida Bright", serif;
+font-weight:bold;
+font-style:normal;
+font-size:1.166667em;
+}
+
+.PoemOne {
+font-family:"Lucida Bright", serif;
+font-size:1.166667em;
+hyphens:none;
+}
+
+.p2 {
+text-align:left;
+margin-top:0;
+}
+
+.p1 {
+margin-top:0;
+}
+
+.p5 {
+margin-top:1em;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+letter-spacing:0;
+}
+
+.p4 {
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+letter-spacing:0;
+}
+
+.p3 {
+margin-top:1em;
+}
+
+.span3 {
+font-family:Arial, sans-serif;
+}
+
+.span2 {
+font-weight:normal;
+}
+
+.span1 {
+font-weight:normal;
+}
+
+.dropCap_1 {
+float:left;
+font-size:200.0%;
+line-height:1;
+margin-right:0;
+}
+.paragraph2 {
+margin: auto;
+width: 30%;
+margin-top: 5%;
+}

@@ -1,0 +1,55 @@
+@font-face {
+	font-family: "Palatino Linotype";
+	font-style: normal;
+	font-weight: bold;
+	src: url("../font/palab.ttf");
+}
+@font-face {
+	font-family: "Palatino Linotype";
+	font-style: italic;
+	font-weight: normal;
+	src: url("../font/palai.ttf");
+}
+@font-face {
+	font-family: "Palatino Linotype";
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/pala.ttf");
+}
+.Title {
+font-family:"Palatino Linotype", serif;
+font-weight:bold;
+font-style:normal;
+font-size:2.44862em;
+hyphens:none;
+}
+
+.Author {
+font-family:"Palatino Linotype", serif;
+font-weight:normal;
+font-style:italic;
+font-size:1.883554em;
+hyphens:none;
+line-height:0.790123;
+}
+
+.PoemBody {
+font-family:"Palatino Linotype", serif;
+font-weight:normal;
+font-style:normal;
+font-size:1.601021em;
+letter-spacing:-0.01em;
+hyphens:none;
+}
+
+.p1 {
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+letter-spacing:0;
+}
+.paragraph3 {
+width: 35%;
+margin: auto;
+margin-top: 12%;
+}
