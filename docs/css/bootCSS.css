@@ -1,0 +1,23 @@
+:root {
+    scrollbar-gutter: auto !important;
+}
+.header a:link, .header a:visited {
+    background-color: rgb(115, 135, 80);
+    color: rgb(0, 0, 0);
+    padding: 6px 20px;
+    border-radius: 5px;
+    }
+.header a:hover {
+    background-color: darkolivegreen;
+    color: aliceblue;
+    box-shadow: 0 4px 8px black;
+}
+@font-face {
+	font-family: "Lora";
+	font-style: normal;
+	font-weight: normal;
+	src: url(font/Lora-Italic-VariableFont_wght.ttf)
+}
+.header {
+    font-family: Lora;
+}
