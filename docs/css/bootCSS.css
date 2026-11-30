@@ -4,8 +4,9 @@
 .header a:link, .header a:visited {
     background-color: rgb(115, 135, 80);
     color: rgb(0, 0, 0);
-    padding: 6px 20px;
+    font-size: 15px;
     border-radius: 5px;
+    text-decoration: none;
     }
 .header a:hover {
     background-color: darkolivegreen;
